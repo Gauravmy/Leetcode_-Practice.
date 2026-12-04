@@ -117,6 +117,7 @@
 | ------- |
 | [0035-search-insert-position](https://github.com/Gauravmy/Leetcode_-Practice./tree/master/0035-search-insert-position) |
 | [0436-find-right-interval](https://github.com/Gauravmy/Leetcode_-Practice./tree/master/0436-find-right-interval) |
+| [0633-sum-of-square-numbers](https://github.com/Gauravmy/Leetcode_-Practice./tree/master/0633-sum-of-square-numbers) |
 | [1201-ugly-number-iii](https://github.com/Gauravmy/Leetcode_-Practice./tree/master/1201-ugly-number-iii) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Gauravmy/Leetcode_-Practice./tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Gauravmy/Leetcode_-Practice./tree/master/2089-find-target-indices-after-sorting-array) |
@@ -223,6 +224,7 @@
 | [0088-merge-sorted-array](https://github.com/Gauravmy/Leetcode_-Practice./tree/master/0088-merge-sorted-array) |
 | [0202-happy-number](https://github.com/Gauravmy/Leetcode_-Practice./tree/master/0202-happy-number) |
 | [0524-longest-word-in-dictionary-through-deleting](https://github.com/Gauravmy/Leetcode_-Practice./tree/master/0524-longest-word-in-dictionary-through-deleting) |
+| [0633-sum-of-square-numbers](https://github.com/Gauravmy/Leetcode_-Practice./tree/master/0633-sum-of-square-numbers) |
 | [0647-palindromic-substrings](https://github.com/Gauravmy/Leetcode_-Practice./tree/master/0647-palindromic-substrings) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Gauravmy/Leetcode_-Practice./tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/Gauravmy/Leetcode_-Practice./tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
@@ -268,6 +270,7 @@
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Gauravmy/Leetcode_-Practice./tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Gauravmy/Leetcode_-Practice./tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0504-base-7](https://github.com/Gauravmy/Leetcode_-Practice./tree/master/0504-base-7) |
+| [0633-sum-of-square-numbers](https://github.com/Gauravmy/Leetcode_-Practice./tree/master/0633-sum-of-square-numbers) |
 | [1201-ugly-number-iii](https://github.com/Gauravmy/Leetcode_-Practice./tree/master/1201-ugly-number-iii) |
 | [1344-angle-between-hands-of-a-clock](https://github.com/Gauravmy/Leetcode_-Practice./tree/master/1344-angle-between-hands-of-a-clock) |
 | [1352-product-of-the-last-k-numbers](https://github.com/Gauravmy/Leetcode_-Practice./tree/master/1352-product-of-the-last-k-numbers) |
