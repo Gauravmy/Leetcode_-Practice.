@@ -1,15 +1,22 @@
-constexpr int N=1e5;
-char t[N];
+
 class Solution {
 public:
-    static string resultingString(string& s) {
-        int n=0;
+    string resultingString(string s) {
+        string st;
+
         for (char c : s) {
-            if (n>0 && (abs(t[n-1]-c)==1 || abs(t[n-1]-c)==25) )
-                n--;  // cancel with last character in result string
-            else 
-                t[n++]=c;
+            if (!st.empty()) {
+                int diff = abs(st.back() - c);
+
+                if (diff == 1 || diff == 25) {
+                    st.pop_back();
+                    continue;
+                }
+            }
+
+            st.push_back(c);
         }
-        return string(t, t+n);
+
+        return st;
     }
 };
