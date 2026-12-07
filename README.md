@@ -8,6 +8,7 @@
 | [0022-generate-parentheses](https://github.com/Gauravmy/Leetcode_-Practice./tree/master/0022-generate-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/Gauravmy/Leetcode_-Practice./tree/master/0032-longest-valid-parentheses) |
 | [0301-remove-invalid-parentheses](https://github.com/Gauravmy/Leetcode_-Practice./tree/master/0301-remove-invalid-parentheses) |
+| [0387-first-unique-character-in-a-string](https://github.com/Gauravmy/Leetcode_-Practice./tree/master/0387-first-unique-character-in-a-string) |
 | [0405-convert-a-number-to-hexadecimal](https://github.com/Gauravmy/Leetcode_-Practice./tree/master/0405-convert-a-number-to-hexadecimal) |
 | [0434-number-of-segments-in-a-string](https://github.com/Gauravmy/Leetcode_-Practice./tree/master/0434-number-of-segments-in-a-string) |
 | [0459-repeated-substring-pattern](https://github.com/Gauravmy/Leetcode_-Practice./tree/master/0459-repeated-substring-pattern) |
@@ -189,6 +190,7 @@
 | [0128-longest-consecutive-sequence](https://github.com/Gauravmy/Leetcode_-Practice./tree/master/0128-longest-consecutive-sequence) |
 | [0202-happy-number](https://github.com/Gauravmy/Leetcode_-Practice./tree/master/0202-happy-number) |
 | [0219-contains-duplicate-ii](https://github.com/Gauravmy/Leetcode_-Practice./tree/master/0219-contains-duplicate-ii) |
+| [0387-first-unique-character-in-a-string](https://github.com/Gauravmy/Leetcode_-Practice./tree/master/0387-first-unique-character-in-a-string) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/Gauravmy/Leetcode_-Practice./tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0645-set-mismatch](https://github.com/Gauravmy/Leetcode_-Practice./tree/master/0645-set-mismatch) |
 | [1202-smallest-string-with-swaps](https://github.com/Gauravmy/Leetcode_-Practice./tree/master/1202-smallest-string-with-swaps) |
@@ -398,6 +400,7 @@
 ## Counting
 |  |
 | ------- |
+| [0387-first-unique-character-in-a-string](https://github.com/Gauravmy/Leetcode_-Practice./tree/master/0387-first-unique-character-in-a-string) |
 | [1267-count-servers-that-communicate](https://github.com/Gauravmy/Leetcode_-Practice./tree/master/1267-count-servers-that-communicate) |
 ## Ordered Set
 |  |
@@ -413,6 +416,7 @@
 ## Queue
 |  |
 | ------- |
+| [0387-first-unique-character-in-a-string](https://github.com/Gauravmy/Leetcode_-Practice./tree/master/0387-first-unique-character-in-a-string) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/Gauravmy/Leetcode_-Practice./tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
 ## Monotonic Stack
 |  |
