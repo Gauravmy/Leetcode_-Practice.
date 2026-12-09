@@ -26,6 +26,7 @@
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Gauravmy/Leetcode_-Practice./tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/Gauravmy/Leetcode_-Practice./tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/Gauravmy/Leetcode_-Practice./tree/master/2243-calculate-digit-sum-of-a-string) |
+| [2301-match-substring-after-replacement](https://github.com/Gauravmy/Leetcode_-Practice./tree/master/2301-match-substring-after-replacement) |
 | [2409-count-days-spent-together](https://github.com/Gauravmy/Leetcode_-Practice./tree/master/2409-count-days-spent-together) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/Gauravmy/Leetcode_-Practice./tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/Gauravmy/Leetcode_-Practice./tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
@@ -91,6 +92,7 @@
 | [2089-find-target-indices-after-sorting-array](https://github.com/Gauravmy/Leetcode_-Practice./tree/master/2089-find-target-indices-after-sorting-array) |
 | [2097-valid-arrangement-of-pairs](https://github.com/Gauravmy/Leetcode_-Practice./tree/master/2097-valid-arrangement-of-pairs) |
 | [2256-minimum-average-difference](https://github.com/Gauravmy/Leetcode_-Practice./tree/master/2256-minimum-average-difference) |
+| [2301-match-substring-after-replacement](https://github.com/Gauravmy/Leetcode_-Practice./tree/master/2301-match-substring-after-replacement) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/Gauravmy/Leetcode_-Practice./tree/master/2333-minimum-sum-of-squared-difference) |
 | [2553-separate-the-digits-in-an-array](https://github.com/Gauravmy/Leetcode_-Practice./tree/master/2553-separate-the-digits-in-an-array) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/Gauravmy/Leetcode_-Practice./tree/master/2567-minimum-score-by-changing-two-elements) |
@@ -199,6 +201,7 @@
 | [0645-set-mismatch](https://github.com/Gauravmy/Leetcode_-Practice./tree/master/0645-set-mismatch) |
 | [1202-smallest-string-with-swaps](https://github.com/Gauravmy/Leetcode_-Practice./tree/master/1202-smallest-string-with-swaps) |
 | [1357-apply-discount-every-n-orders](https://github.com/Gauravmy/Leetcode_-Practice./tree/master/1357-apply-discount-every-n-orders) |
+| [2301-match-substring-after-replacement](https://github.com/Gauravmy/Leetcode_-Practice./tree/master/2301-match-substring-after-replacement) |
 | [2747-count-zero-request-servers](https://github.com/Gauravmy/Leetcode_-Practice./tree/master/2747-count-zero-request-servers) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/Gauravmy/Leetcode_-Practice./tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/Gauravmy/Leetcode_-Practice./tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
@@ -394,6 +397,7 @@
 |  |
 | ------- |
 | [0459-repeated-substring-pattern](https://github.com/Gauravmy/Leetcode_-Practice./tree/master/0459-repeated-substring-pattern) |
+| [2301-match-substring-after-replacement](https://github.com/Gauravmy/Leetcode_-Practice./tree/master/2301-match-substring-after-replacement) |
 ## Z Algorithm
 |  |
 | ------- |
