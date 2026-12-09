@@ -281,6 +281,7 @@
 ## Math
 |  |
 | ------- |
+| [0050-powx-n](https://github.com/Gauravmy/Leetcode_-Practice./tree/master/0050-powx-n) |
 | [0202-happy-number](https://github.com/Gauravmy/Leetcode_-Practice./tree/master/0202-happy-number) |
 | [0313-super-ugly-number](https://github.com/Gauravmy/Leetcode_-Practice./tree/master/0313-super-ugly-number) |
 | [0405-convert-a-number-to-hexadecimal](https://github.com/Gauravmy/Leetcode_-Practice./tree/master/0405-convert-a-number-to-hexadecimal) |
@@ -486,4 +487,8 @@
 |  |
 | ------- |
 | [2097-valid-arrangement-of-pairs](https://github.com/Gauravmy/Leetcode_-Practice./tree/master/2097-valid-arrangement-of-pairs) |
+## Recursion
+|  |
+| ------- |
+| [0050-powx-n](https://github.com/Gauravmy/Leetcode_-Practice./tree/master/0050-powx-n) |
 <!---LeetCode Topics End-->
