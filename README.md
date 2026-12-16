@@ -7,6 +7,7 @@
 | [0020-valid-parentheses](https://github.com/Gauravmy/Leetcode_-Practice./tree/master/0020-valid-parentheses) |
 | [0022-generate-parentheses](https://github.com/Gauravmy/Leetcode_-Practice./tree/master/0022-generate-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/Gauravmy/Leetcode_-Practice./tree/master/0032-longest-valid-parentheses) |
+| [0171-excel-sheet-column-number](https://github.com/Gauravmy/Leetcode_-Practice./tree/master/0171-excel-sheet-column-number) |
 | [0301-remove-invalid-parentheses](https://github.com/Gauravmy/Leetcode_-Practice./tree/master/0301-remove-invalid-parentheses) |
 | [0387-first-unique-character-in-a-string](https://github.com/Gauravmy/Leetcode_-Practice./tree/master/0387-first-unique-character-in-a-string) |
 | [0389-find-the-difference](https://github.com/Gauravmy/Leetcode_-Practice./tree/master/0389-find-the-difference) |
@@ -299,6 +300,7 @@
 |  |
 | ------- |
 | [0050-powx-n](https://github.com/Gauravmy/Leetcode_-Practice./tree/master/0050-powx-n) |
+| [0171-excel-sheet-column-number](https://github.com/Gauravmy/Leetcode_-Practice./tree/master/0171-excel-sheet-column-number) |
 | [0202-happy-number](https://github.com/Gauravmy/Leetcode_-Practice./tree/master/0202-happy-number) |
 | [0313-super-ugly-number](https://github.com/Gauravmy/Leetcode_-Practice./tree/master/0313-super-ugly-number) |
 | [0405-convert-a-number-to-hexadecimal](https://github.com/Gauravmy/Leetcode_-Practice./tree/master/0405-convert-a-number-to-hexadecimal) |
