@@ -1,27 +1,44 @@
 class Solution {
 public:
     int longestArithmetic(vector<int>& nums) {
-        int n = nums.size(), m = n + 1;
-        vector<double> d(m, NAN);  // sentinels
-        for (int j = 1; j < n; j++)
-            d[j] = nums[j] - nums[j - 1];
+        int n = nums.size();
+        int result = 3; // 4 <= nums.length <= 10^5
 
-        vector<int> left(m, 1), right(m, 1);
-        for (int j = 1; j < m; j++)
-            if (d[j] == d[j - 1])
-                left[j] = left[j - 1] + 1;
-        for (int j = m - 2; j >= 0; j--)
-            if (d[j] == d[j + 1])
-                right[j] = right[j + 1] + 1;
+        int len = 2;
 
-        int ans = ranges::max(left) + 1;  // a run and one free difference
-        for (int j = 1; j < m - 2; j++) {
-            double s = d[j] + d[j + 1];  // j replaced: both difs become s / 2
-            int l = 2 * d[j - 1] == s ? left[j - 1] : 0;
-            int r = 2 * d[j + 2] == s ? right[j + 2] : 0;
-            ans = max(ans, l + 2 + r);
+        // Explore +1 cases in existing arithmetic subarrays
+        for (int i = 2; i < n; i++) {
+            if (nums[i] - nums[i - 1] == nums[i - 1] - nums[i - 2])
+                len++;
+            else
+                len = 2;
+
+            result = max(result, min(n, len + 1));
         }
 
-        return min(ans, n - 1) + 1;
+        // Explore merge cases
+        for (int i = 1; i + 1 < n; i++) {
+            int gap = nums[i + 1] - nums[i - 1];
+
+            if (gap % 2 != 0)
+                continue;
+
+            int d = gap / 2;
+
+            if (nums[i] - nums[i - 1] == d)
+                continue;
+
+            int left = 1;
+            for (int j = i - 1; j >= 1 && nums[j] - nums[j - 1] == d; j--)
+                left++;
+
+            int right = 1;
+            for (int j = i + 1; j + 1 < n && nums[j + 1] - nums[j] == d; j++)
+                right++;
+
+            result = max(result, left + 1 + right);
+        }
+
+        return result;
     }
 };
