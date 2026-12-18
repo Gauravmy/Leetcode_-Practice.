@@ -115,6 +115,7 @@
 | [3364-minimum-positive-sum-subarray](https://github.com/Gauravmy/Leetcode_-Practice./tree/master/3364-minimum-positive-sum-subarray) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/Gauravmy/Leetcode_-Practice./tree/master/3411-maximum-subarray-with-equal-products) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/Gauravmy/Leetcode_-Practice./tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Gauravmy/Leetcode_-Practice./tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/Gauravmy/Leetcode_-Practice./tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/Gauravmy/Leetcode_-Practice./tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/Gauravmy/Leetcode_-Practice./tree/master/3619-count-islands-with-total-value-divisible-by-k) |
@@ -181,6 +182,7 @@
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/Gauravmy/Leetcode_-Practice./tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/Gauravmy/Leetcode_-Practice./tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/Gauravmy/Leetcode_-Practice./tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Gauravmy/Leetcode_-Practice./tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/Gauravmy/Leetcode_-Practice./tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
 | [3665-twisted-mirror-path-count](https://github.com/Gauravmy/Leetcode_-Practice./tree/master/3665-twisted-mirror-path-count) |
 | [3693-climbing-stairs-ii](https://github.com/Gauravmy/Leetcode_-Practice./tree/master/3693-climbing-stairs-ii) |
@@ -449,6 +451,7 @@
 | [1732-find-the-highest-altitude](https://github.com/Gauravmy/Leetcode_-Practice./tree/master/1732-find-the-highest-altitude) |
 | [2256-minimum-average-difference](https://github.com/Gauravmy/Leetcode_-Practice./tree/master/2256-minimum-average-difference) |
 | [3364-minimum-positive-sum-subarray](https://github.com/Gauravmy/Leetcode_-Practice./tree/master/3364-minimum-positive-sum-subarray) |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Gauravmy/Leetcode_-Practice./tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 ## Queue
 |  |
 | ------- |
@@ -516,4 +519,8 @@
 |  |
 | ------- |
 | [0050-powx-n](https://github.com/Gauravmy/Leetcode_-Practice./tree/master/0050-powx-n) |
+## Li Chao Tree
+|  |
+| ------- |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Gauravmy/Leetcode_-Practice./tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 <!---LeetCode Topics End-->
