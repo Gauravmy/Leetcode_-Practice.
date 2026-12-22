@@ -1,22 +1,14 @@
 class Solution {
     public int minDeletion(String s, int k) {
-        int[] freq = new int[26];
-        int distinct = 0;
-        for (int i = 0; i < s.length(); i++) {
-            if (freq[s.charAt(i) - 'a']++ == 0) distinct++;
-        }
-        int remove = distinct - k;
-        if (remove <= 0) return 0;
+        int[] f = new int[26];
+        for (char c : s.toCharArray()) f[c-'a']++;
 
-        int[] cnt = new int[17];
-        for (int f : freq) if (f > 0) cnt[f]++;
-
+        Arrays.sort(f);
         int ans = 0;
-        for (int f = 1; remove > 0; f++) {
-            int take = Math.min(cnt[f], remove);
-            ans += take * f;
-            remove -= take;
-        }
+
+        for (int i = 0; i < 26-k; i++)
+            ans += f[i];
+
         return ans;
     }
 }
