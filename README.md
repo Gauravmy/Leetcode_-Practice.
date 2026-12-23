@@ -73,6 +73,7 @@
 | ------- |
 | [0035-search-insert-position](https://github.com/Gauravmy/Leetcode_-Practice./tree/master/0035-search-insert-position) |
 | [0088-merge-sorted-array](https://github.com/Gauravmy/Leetcode_-Practice./tree/master/0088-merge-sorted-array) |
+| [0120-triangle](https://github.com/Gauravmy/Leetcode_-Practice./tree/master/0120-triangle) |
 | [0128-longest-consecutive-sequence](https://github.com/Gauravmy/Leetcode_-Practice./tree/master/0128-longest-consecutive-sequence) |
 | [0219-contains-duplicate-ii](https://github.com/Gauravmy/Leetcode_-Practice./tree/master/0219-contains-duplicate-ii) |
 | [0312-burst-balloons](https://github.com/Gauravmy/Leetcode_-Practice./tree/master/0312-burst-balloons) |
@@ -179,6 +180,7 @@
 | ------- |
 | [0022-generate-parentheses](https://github.com/Gauravmy/Leetcode_-Practice./tree/master/0022-generate-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/Gauravmy/Leetcode_-Practice./tree/master/0032-longest-valid-parentheses) |
+| [0120-triangle](https://github.com/Gauravmy/Leetcode_-Practice./tree/master/0120-triangle) |
 | [0312-burst-balloons](https://github.com/Gauravmy/Leetcode_-Practice./tree/master/0312-burst-balloons) |
 | [0313-super-ugly-number](https://github.com/Gauravmy/Leetcode_-Practice./tree/master/0313-super-ugly-number) |
 | [0413-arithmetic-slices](https://github.com/Gauravmy/Leetcode_-Practice./tree/master/0413-arithmetic-slices) |
