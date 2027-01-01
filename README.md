@@ -151,6 +151,7 @@
 |  |
 | ------- |
 | [0035-search-insert-position](https://github.com/Gauravmy/Leetcode_-Practice./tree/master/0035-search-insert-position) |
+| [0278-first-bad-version](https://github.com/Gauravmy/Leetcode_-Practice./tree/master/0278-first-bad-version) |
 | [0436-find-right-interval](https://github.com/Gauravmy/Leetcode_-Practice./tree/master/0436-find-right-interval) |
 | [0633-sum-of-square-numbers](https://github.com/Gauravmy/Leetcode_-Practice./tree/master/0633-sum-of-square-numbers) |
 | [1201-ugly-number-iii](https://github.com/Gauravmy/Leetcode_-Practice./tree/master/1201-ugly-number-iii) |
@@ -574,4 +575,8 @@
 |  |
 | ------- |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Gauravmy/Leetcode_-Practice./tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/Gauravmy/Leetcode_-Practice./tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
